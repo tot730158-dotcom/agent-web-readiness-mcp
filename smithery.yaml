@@ -1,0 +1,20 @@
+# Smithery configuration — https://smithery.ai/docs/config
+# The local tools need no configuration. `apifyToken` is optional and only
+# enables the apify_cloud_audit tool on the user's own Apify account.
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      apifyToken:
+        type: string
+        description: >-
+          Optional. Your own Apify API token, enabling the optional
+          apify_cloud_audit live-domain tool. Leave empty to use only the
+          free local tools (no network, no key).
+  commandFunction: |-
+    (config) => ({
+      command: 'python3',
+      args: ['server.py'],
+      env: config.apifyToken ? { APIFY_TOKEN: config.apifyToken } : {}
+    })

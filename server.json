@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.tot730158-dotcom/agent-web-readiness-mcp",
+  "title": "Agent Web Readiness",
+  "description": "Check llms.txt, AI-crawler robots rules and agent readiness locally; optional Apify cloud audit.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/tot730158-dotcom/agent-web-readiness-mcp",
+    "source": "github"
+  }
+}
