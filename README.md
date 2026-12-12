@@ -44,7 +44,17 @@ Related Actor: turn documentation into retrieval-ready chunks with
 
 ## Install
 
-Clone the repo (replace the path below with wherever you cloned it):
+One command, no clone (requires [uv](https://docs.astral.sh/uv/)):
+
+```bash
+uvx --from git+https://github.com/tot730158-dotcom/agent-web-readiness-mcp agent-web-readiness-mcp
+```
+
+That speaks MCP over stdio; Ctrl-C to stop. In any MCP client config,
+use `uvx` as the command with args
+`["--from", "git+https://github.com/tot730158-dotcom/agent-web-readiness-mcp", "agent-web-readiness-mcp"]`.
+
+Or clone and run directly (Python 3.10+, no dependencies):
 
 ```bash
 git clone https://github.com/tot730158-dotcom/agent-web-readiness-mcp.git
@@ -52,13 +62,19 @@ cd agent-web-readiness-mcp
 python3 server.py   # speaks MCP over stdio; Ctrl-C to stop
 ```
 
-> The GitHub URL above is the intended home of this repo; if you are
-> reading this from a local checkout before it is published, just use
-> your local absolute path to `server.py` in the configs below.
+In the path-based snippets below, replace
+`/absolute/path/to/agent-web-readiness-mcp` with your real path. The
+`APIFY_TOKEN` env entry is optional — omit it entirely to use only the
+free local tools.
 
-In every snippet, replace `/absolute/path/to/agent-web-readiness-mcp`
-with your real path. The `APIFY_TOKEN` env entry is optional — omit it
-entirely to use only the free local tools.
+## Glama listing
+
+[![tot730158-dotcom/agent-web-readiness-mcp MCP server](https://glama.ai/mcp/servers/tot730158-dotcom/agent-web-readiness-mcp/badges/score.svg)](https://glama.ai/mcp/servers/tot730158-dotcom/agent-web-readiness-mcp)
+
+This server is listed on Glama:
+<https://glama.ai/mcp/servers/tot730158-dotcom/agent-web-readiness-mcp>
+— browse its tools and quality score there, or test it online with
+[MCP Inspector](https://glama.ai/mcp/inspector) before installing.
 
 ### Claude Desktop
 
