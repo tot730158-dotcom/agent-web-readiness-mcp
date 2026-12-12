@@ -164,3 +164,13 @@ functions (`check_llms_txt`, `audit_robots_ai`, `score_agent_readiness`,
 ## License
 
 [MIT](LICENSE)
+
+## Hosted Cloud / Batch API (Apify)
+
+[![Apify](https://img.shields.io/badge/Apify-ttt__823-blue)](https://apify.com/ttt_823)
+
+- [Grok PR Review](https://apify.com/ttt_823/grok-pr-review)
+- [AI Readiness & llms.txt Fix Kit](https://apify.com/ttt_823/ai-readiness-llms-fix-kit)
+- [Docs to RAG Chunks](https://apify.com/ttt_823/docs-to-rag-chunks)
+- [Pricing & Changelog Monitor](https://apify.com/ttt_823/pricing-changelog-monitor)
+- [B2B Tech-Stack & Hiring Signals](https://apify.com/ttt_823/b2b-techstack-hiring-signals)
