@@ -416,6 +416,7 @@ def apify_cloud_audit(args: dict, token: str | None = None,
 TOOLS = [
     {
         "name": "check_llms_txt",
+        "annotations": {"readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": False},
         "description": "Validate llms.txt content locally (free, no network): "
                        "H1 title, blockquote summary, sections, links, "
                        "descriptions, HTTPS, duplicates. Paste the file "
@@ -431,6 +432,7 @@ TOOLS = [
     },
     {
         "name": "audit_robots_ai",
+        "annotations": {"readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": False},
         "description": "Audit robots.txt content locally (free, no network) "
                        "for AI-crawler rules (GPTBot, ClaudeBot, "
                        "PerplexityBot, Google-Extended, CCBot, …): "
@@ -446,6 +448,7 @@ TOOLS = [
     },
     {
         "name": "score_agent_readiness",
+        "annotations": {"readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": False},
         "description": "Score a site's agent readiness 0-100 locally (free, "
                        "no network) from llms.txt + robots.txt content and "
                        "optional boolean signals, with prioritised fixes.",
@@ -471,6 +474,7 @@ TOOLS = [
     },
     {
         "name": "apify_cloud_audit",
+        "annotations": {"readOnlyHint": False, "destructiveHint": False, "idempotentHint": False, "openWorldHint": True},
         "description": "OPTIONAL live-domain audit via the Apify Actor "
                        "ttt_823/ai-readiness-llms-fix-kit (fetches the real "
                        "site, generates draft llms.txt + robots fixes; "
