@@ -1,5 +1,7 @@
 # agent-web-readiness-mcp
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/tot730158-dotcom-agent-web-readiness-mcp-mkdnyt?v=e1928ce1ecbc530929f47e6180080e4f)](https://m8ven.ai/mcp/tot730158-dotcom-agent-web-readiness-mcp-mkdnyt?s=readme)
+
 A zero-dependency [Model Context Protocol](https://modelcontextprotocol.io)
 server that checks whether a website is ready for AI agents: `llms.txt`
 validity, AI-crawler rules in `robots.txt`, and a 0–100 agent-readiness
